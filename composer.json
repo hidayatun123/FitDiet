@@ -1,0 +1,10 @@
+{
+    "require": {
+        "aws/aws-sdk-php": "3.300.5"
+    },
+    "config": {
+        "audit": {
+            "block-insecure": false
+        }
+    }
+}

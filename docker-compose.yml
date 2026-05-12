@@ -1,0 +1,25 @@
+services:
+
+  php:
+
+    image: php:8.2-apache
+
+    container_name: challengefit-app
+
+    ports:
+      - "8080:80"
+
+    volumes:
+      - ./:/var/www/html
+
+  localstack:
+
+    image: localstack/localstack:3.0
+
+    container_name: localstack
+
+    ports:
+      - "4566:4566"
+
+    environment:
+      - SERVICES=dynamodb
